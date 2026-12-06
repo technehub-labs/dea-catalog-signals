@@ -11,3 +11,5 @@ This index tracks every change request that lands on this repository.
 
 Series tag `CR-SIG-CAT-NN`, sequential. Cross-repo CRs that touch this
 repository are recorded here with their home-repo identifier.
+| [CR-SIG-CAT-02](CR-SIG-CAT-02-entity-dossier.md) | Entity Dossier Scaffold (Signal) | **Landed (this PR)** | Additive dossier: metamodel definition, consumption contract, material resources, grounding standard. No records or layout changes. |
+
