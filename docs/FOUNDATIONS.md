@@ -31,8 +31,13 @@ candidate → corroborated → reviewed → canonical.
 ## 4. Allocation
 
 `dea:entity-signal` (alias `SIG`), layer L2 / L2-innovation-foresight, pinned against
-OpenDEAM v0.8.0. Validated remotely by `validate-allocation.yml`
-and locally by Gate 2. Upstream pins live in `dependencies.yaml`.
+OpenDEAM v0.9.3. Validated remotely by `validate-allocation.yml`
+using the reusable validator implementation at commit
+`6c527202c9ca6165fab82eb5520d85b4c0b784d5`, and locally by Gate 2.
+Upstream pins live in `dependencies.yaml`.
+
+The independent OpenDEA metamodel release remains `1.0.0`; it is not
+the OpenDEAM root-model release pin.
 
 ## 5. Cross-catalogue reference policy
 
