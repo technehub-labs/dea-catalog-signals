@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-SIG-CAT-03 |
 | **Title** | Install validated OpenDEAM allocation projection receiver |
-| **Status** | Proposed (this PR) |
+| **Status** | Landed |
 | **Repository** | `technehub-labs/dea-catalog-signals` |
 | **Date** | 2026-12-15 |
 | **Depends on** | OpenDEAM v0.9.3; canonical projector in `dea-architecture-framework`; fan-out contract tracked by `dea-architecture-framework#38` |
